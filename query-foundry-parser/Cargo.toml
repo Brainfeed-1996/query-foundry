@@ -1,0 +1,9 @@
+[package]
+name = "query-foundry-parser"
+version.workspace = true
+edition.workspace = true
+description = "Parser SQL analytique (lexer + parser)"
+
+[dependencies]
+query-foundry-core.workspace = true
+serde.workspace = true

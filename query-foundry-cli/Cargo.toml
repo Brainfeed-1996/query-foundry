@@ -1,0 +1,12 @@
+[package]
+name = "query-foundry-cli"
+version.workspace = true
+edition.workspace = true
+description = "Interface en ligne de commande"
+
+[dependencies]
+query-foundry-core.workspace = true
+query-foundry-parser.workspace = true
+query-foundry-optimizer.workspace = true
+clap = { version = "4.5", features = ["derive"] }
+serde.workspace = true

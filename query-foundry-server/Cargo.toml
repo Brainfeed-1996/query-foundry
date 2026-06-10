@@ -1,0 +1,21 @@
+[package]
+name = "query-foundry-server"
+version.workspace = true
+edition.workspace = true
+description = "Serveur HTTP REST pour le moteur"
+
+[dependencies]
+query-foundry-core.workspace = true
+query-foundry-parser.workspace = true
+query-foundry-optimizer.workspace = true
+query-foundry-execution.workspace = true
+tokio.workspace = true
+axum = "0.7"
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dependencies.clap]
+version = "4.5"
+features = ["derive"]

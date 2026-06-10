@@ -1,0 +1,10 @@
+[package]
+name = "query-foundry-benchmarks"
+version.workspace = true
+edition.workspace = true
+description = "Benchmarks row-based / columnar"
+[dependencies]
+rand.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+rand_distr.workspace = true

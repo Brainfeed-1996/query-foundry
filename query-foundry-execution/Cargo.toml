@@ -1,0 +1,11 @@
+[package]
+name = "query-foundry-execution"
+version.workspace = true
+edition.workspace = true
+description = "Exécution physique et opérateurs"
+
+[dependencies]
+query-foundry-core.workspace = true
+query-foundry-optimizer.workspace = true
+serde.workspace = true
+uuid.workspace = true

@@ -1,0 +1,9 @@
+[package]
+name = "query-foundry-columnar"
+version.workspace = true
+edition.workspace = true
+description = "Colonne vectorisée CPU/GPU"
+
+[dependencies]
+serde.workspace = true
+rayon.workspace = true

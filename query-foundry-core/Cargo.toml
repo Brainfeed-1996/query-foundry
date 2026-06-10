@@ -1,0 +1,13 @@
+[package]
+name = "query-foundry-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+description = "Types fondamentaux du moteur Query Foundry"
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+rand.workspace = true
+murmurhash32.workspace = true
